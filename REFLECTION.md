@@ -1,0 +1,3 @@
+This is a project that interacts directly with people feelings and we never have thought that only programming an Arduino and some other component we could get it. It also have been interesting because it provide us information about different components, in the way that we have made a research to implement the components that fits with our project.
+
+To produce this feeling we have worked with cold. At the beginning we didn’t know how to do it, but this term we have worked with Peltier thermoelectric and we have applied some knowledges on this project. So, it’s interesting to apply it to a innovative product.
