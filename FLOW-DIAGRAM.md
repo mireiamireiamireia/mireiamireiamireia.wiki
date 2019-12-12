@@ -1,1 +1,1 @@
-FOTO
+![](https://github.com/mireiamireiamireia/mireiamireiamireia/blob/master/flow%20diagram_page-0001.jpg)
